@@ -1,0 +1,36 @@
+{
+  "python": "3.12.12",
+  "sistema": "Linux",
+  "version_sistema": "7.3.4+deb13-amd64",
+  "arquitectura": "x86_64",
+  "procesador": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+  "memoria_fisica_bytes": 16478765056,
+  "librerias": {
+    "numpy": "2.4.6",
+    "pennylane": "0.45.1",
+    "pyquil": "4.18.0",
+    "matplotlib": "3.11.2"
+  },
+  "protocolo": {
+    "semillas_shots": "10000..10029",
+    "repeticiones_por_shots": 30,
+    "shots": [
+      100,
+      500,
+      1000,
+      5000
+    ],
+    "muestras_por_medicion_temporal": 7,
+    "duracion_minima_lote_s": 0.05,
+    "estadistico_temporal": "mediana por llamada",
+    "simulacion": "ideal, CPU local, sin ruido físico"
+  },
+  "pendiente_log_desviacion_frente_shots": -0.4846093228643896,
+  "pendiente_teorica_esperada": -0.5,
+  "comando_reproduccion": [
+    "python3 scripts/ejecutar_experimentos.py",
+    "python3 scripts/analizar_resultados.py",
+    "python3 scripts/generar_graficas.py",
+    "python3 scripts/generar_circuitos.py"
+  ]
+}

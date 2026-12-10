@@ -1,0 +1,15 @@
+num_cubits,iteraciones,construccion,num_puertas,profundidad,puertas_un_cubit,puertas_multicubit
+2,1,matricial,8,5,6,2
+2,1,puertas,16,11,14,2
+3,2,matricial,19,9,15,4
+3,2,puertas,39,21,35,4
+4,3,matricial,34,13,28,6
+4,3,puertas,70,31,64,6
+5,4,matricial,53,17,45,8
+5,4,puertas,109,41,101,8
+6,6,matricial,90,25,78,12
+6,6,puertas,186,61,174,12
+7,8,matricial,135,33,119,16
+7,8,puertas,279,81,263,16
+8,12,matricial,224,49,200,24
+8,12,puertas,464,121,440,24

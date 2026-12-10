@@ -1,0 +1,22 @@
+%% Proceso reproducible de experimentación
+flowchart LR
+    C(["Casos y semillas<br>n · M · k · shots"])
+    E["Ejecución<br>Exacta y muestreo"]
+    D[("Datos<br>CSV")]
+    A["Análisis<br>Validación y recursos"]
+    R[("Resúmenes<br>y metadatos")]
+    S(["Salida<br>Tablas · gráficas · memoria"])
+
+    C --> E --> D --> A --> R --> S
+
+    classDef preparacion fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef ejecucion fill:#dcfce7,stroke:#16a34a,color:#052e16
+    classDef datos fill:#ffedd5,stroke:#ea580c,color:#431407
+    classDef analisis fill:#f3e8ff,stroke:#9333ea,color:#3b0764
+    classDef salida fill:#ccfbf1,stroke:#0f766e,color:#042f2e
+
+    class C preparacion
+    class E ejecucion
+    class D,R datos
+    class A analisis
+    class S salida

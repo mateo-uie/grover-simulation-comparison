@@ -1,0 +1,23 @@
+%% Flujo del algoritmo de Grover
+flowchart LR
+    P(["Preparación<br>Cero → Hadamard → Superposición"])
+    O["Oráculo<br>Marca soluciones"]
+    D["Difusor<br>Amplifica soluciones"]
+    K{"¿Repetir?"}
+    M(["Medición<br>Resultado clásico"])
+
+    P --> O --> D --> K
+    K -- "Sí" --> O
+    K -- "No" --> M
+
+    classDef preparacion fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef oraculo fill:#fee2e2,stroke:#dc2626,color:#450a0a
+    classDef difusor fill:#dcfce7,stroke:#16a34a,color:#052e16
+    classDef decision fill:#fef9c3,stroke:#ca8a04,color:#422006
+    classDef salida fill:#ffedd5,stroke:#ea580c,color:#431407
+
+    class P preparacion
+    class O oraculo
+    class D difusor
+    class K decision
+    class M salida

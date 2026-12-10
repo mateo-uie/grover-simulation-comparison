@@ -1,0 +1,21 @@
+%% Arquitectura experimental del proyecto
+flowchart LR
+    C(["Configuración<br>n · M · k · shots"])
+    T["Teoría<br>Probabilidad esperada"]
+    S["Simulación<br>NumPy · PennyLane · PyQuil"]
+    V["Validación<br>Probabilidad · tiempo · recursos"]
+    R(["Resultados<br>CSV · gráficas · memoria"])
+
+    C --> T --> S --> V --> R
+
+    classDef entrada fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef teoria fill:#ffedd5,stroke:#ea580c,color:#431407
+    classDef simuladores fill:#dcfce7,stroke:#16a34a,color:#052e16
+    classDef validacion fill:#f3e8ff,stroke:#9333ea,color:#3b0764
+    classDef salida fill:#ccfbf1,stroke:#0f766e,color:#042f2e
+
+    class C entrada
+    class T teoria
+    class S simuladores
+    class V validacion
+    class R salida
